@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tdx-etf-momentum-rotation"
+version = "0.1.0"
+description = "A cost-aware ETF momentum rotation backtester for TongdaXin daily data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Huang-chenglong" }]
+keywords = ["quantitative-finance", "etf", "momentum", "backtest", "tongdaxin"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<4",
+]
+
+[project.scripts]
+etf-rotation = "etf_rotation:main"
+
+[project.urls]
+Repository = "https://github.com/Huang-chenglong/etf-momentum-rotation"
+Issues = "https://github.com/Huang-chenglong/etf-momentum-rotation/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["etf_rotation"]

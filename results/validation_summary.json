@@ -1,0 +1,48 @@
+{
+  "strategy": "multi-asset ETF momentum rotation with defensive bond fallback",
+  "data": {
+    "source": "local TongdaXin daily bars; raw market data is not redistributed",
+    "first_date": "2018-01-02",
+    "last_date": "2026-07-22",
+    "split_date": "2023-12-25",
+    "out_of_sample_observations": 621
+  },
+  "assumptions": {
+    "initial_capital_cny": 1000000.0,
+    "commission_rate": 0.00015,
+    "minimum_commission_per_order_cny": 5.0,
+    "single_side_slippage_bps_scenarios": [2.0, 5.0]
+  },
+  "selected_parameters": {
+    "score_mode": "20_60",
+    "top_k": 8,
+    "rebalance_days": 20,
+    "require_long_trend": true,
+    "weighting": "inverse_volatility"
+  },
+  "out_of_sample": {
+    "single_side_2_bps": {
+      "total_return": 0.7805950214684729,
+      "annualized_return": 0.26380076386770424,
+      "annualized_volatility": 0.16226171279041365,
+      "sharpe": 1.524707480641827,
+      "max_drawdown": -0.1450068665608205,
+      "ending_equity_cny": 1780595.021468472,
+      "total_commission_cny": 4532.245813964666,
+      "total_slippage_cny": 5864.510963515744,
+      "total_turnover": 20.215192389851573
+    },
+    "single_side_5_bps": {
+      "total_return": 0.769823012976242,
+      "annualized_return": 0.2606926173274231,
+      "annualized_volatility": 0.16226171279041365,
+      "sharpe": 1.509722992195706,
+      "max_drawdown": -0.14564251571985076,
+      "ending_equity_cny": 1769823.0129762383,
+      "total_commission_cny": 4518.710716357697,
+      "total_slippage_cny": 14614.890983689244,
+      "total_turnover": 20.215192389851573
+    }
+  },
+  "warning": "Historical backtest results are not a guarantee of future returns."
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pip-cache/
+.install-test/
+.coverage
+.venv/
+venv/
+dist/
+build/
+data/
+*.day
+validation.json
